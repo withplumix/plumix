@@ -204,7 +204,7 @@
     "fishery": "catalog:",
     "highlight.js": "^11.12.0",
     "mrmime": "^2.0.1",
-    "sanitize-html": "^2.18.1",
+    "sanitize-html": "^2.18.2",
     "valibot": "catalog:"
   },
   "peerDependencies": {
